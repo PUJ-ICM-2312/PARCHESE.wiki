@@ -4,13 +4,34 @@ Esta es la página principal de la wiki de nuestro repositorio. Aquí encontrar�
 
 > # **👥 Presentación del Equipo**
 Nuestro equipo está conformado por estudiantes/desarrolladores apasionados por la tecnología, la innovación y la solución de problemas reales. A continuación, presentamos a los integrantes del equipo:
-
-| <img src="https://via.placeholder.com/100" width="100"> | <img src="https://i.ibb.co/BK350b7n/Whats-App-Image-2025-04-09-at-2-47-11-PM.jpg" width="100"> |
-|:--:|:--:|
-| **Julian Diaz**  <br> Líder del proyecto <br> [GitHub](https://github.com/juanperez) | **Juan Paez** <br> UX y frontend <br> [GitHub](https://github.com/marialopez) |
-
-| <img src="https://i.ibb.co/q3P79WB3/Whats-App-Image-2025-04-09-at-2-52-07-PM.jpg" width="100"> | <img src="https://via.placeholder.com/100" width="100"> |
-|:--:|:--:|
-| **Miguel Rico** <br> IA y backend <br> [GitHub](https://github.com/andresgomez) | **Nicolas Perez** <br> IA y backend <br> [GitHub](https://github.com/andresgomez) |
-
-
+<table>
+  <thead>
+    <tr>
+      <th>📸 Miembro</th>
+      <th>🧑‍💻 Rol</th>
+      <th>📖 Bio</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><img src="https://via.placeholder.com/100" width="100"/></td>
+      <td><strong>Julian Diaz</strong><br/>Líder del proyecto</td>
+      <td>Encargado de la coordinación general del equipo y el desarrollo backend del sistema.</td>
+    </tr>
+    <tr>
+      <td><img src="https://i.ibb.co/BK350b7n/Whats-App-Image-2025-04-09-at-2-47-11-PM.jpg" width="100"/></td>
+      <td><strong>Juan Paez</strong><br/>UX y frontend</td>
+      <td>Responsable del diseño visual del sistema y de asegurar una experiencia de usuario fluida.</td>
+    </tr>
+    <tr>
+      <td><img src="https://i.ibb.co/q3P79WB3/Whats-App-Image-2025-04-09-at-2-52-07-PM.jpg" width="100"/></td>
+      <td><strong>Miguel Rico</strong><br/>IA y backend</td>
+      <td>Desarrollador de los algoritmos de inteligencia artificial y lógica del servidor.</td>
+    </tr>
+    <tr>
+      <td><img src="https://via.placeholder.com/100" width="100"/></td>
+      <td><strong>Nicolas Perez</strong><br/>IA y backend</td>
+      <td>Apoya en el desarrollo de modelos de clasificación inteligente y pruebas del sistema.</td>
+    </tr>
+  </tbody>
+</table>
