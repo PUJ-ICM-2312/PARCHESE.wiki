@@ -1,7 +1,7 @@
 # 🏠 **Bienvenidos a la Wiki del Proyecto Parchese**
 
 Esta es la página principal de la wiki de nuestro repositorio. Aquí encontrarás toda la documentación necesaria para comprender, instalar, usar y colaborar en el desarrollo de este proyecto.
-
+https://media-mia3-3.cdn.whatsapp.net/v/t61.24694-24/433255515_1003913094613477_4507387775409194624_n.jpg?ccb=11-4&oh=01_Q5Aa1QFSWQ-qHIpa5neHZcH2XJ9tNO01CeeTrlllsiE3IGQ_sg&oe=681F73AD&_nc_sid=5e03e0&_nc_cat=100
 ---
 
 # 👥 **Presentación del Equipo**
