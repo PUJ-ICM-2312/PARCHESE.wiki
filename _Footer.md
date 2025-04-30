@@ -17,7 +17,7 @@ Nuestro equipo está conformado por estudiantes/desarrolladores apasionados por 
   <tbody>
     <tr>
 
-      <td><img src="![WhatsApp Image 2025-04-30 at 12 08 09 PM](https://github.com/user-attachments/assets/a96657d3-6ddb-4599-bd9b-227ea6dff514)
+      <td><img src="https://github.com/user-attachments/assets/a96657d3-6ddb-4599-bd9b-227ea6dff514
 " width="100"/></td>
       <td><strong>Julian Diaz</strong><br/>Líder del proyecto</td>
       <td>Encargado de la coordinación general del equipo y el desarrollo backend del sistema.</td>
