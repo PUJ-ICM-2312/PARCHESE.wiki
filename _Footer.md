@@ -37,3 +37,21 @@ Nuestro equipo está conformado por estudiantes/desarrolladores apasionados por 
     </tr>
   </tbody>
 </table>
+
+## 📊 Diagramas del Proyecto
+
+### 🧭 Diagrama de Casos de Uso
+
+Este diagrama representa las distintas interacciones posibles entre los tipos de usuario y el sistema:
+
+![Casos de uso](../assets/a09a87ed-16e5-4daa-87d5-381c32ebdf7d.png)
+
+---
+
+### 🧱 Diagrama de Clases
+
+El siguiente diagrama muestra las clases principales del sistema y sus relaciones:
+
+![Diagrama de clases](../assets/WhatsApp%20Image%202025-04-30%20at%2011.54.59%20AM.jpeg)
+
+---
