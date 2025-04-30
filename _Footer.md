@@ -1,7 +1,7 @@
 # 🏠 **Bienvenidos a la Wiki del Proyecto Parchese**
 
 Esta es la página principal de la wiki de nuestro repositorio. Aquí encontrarás toda la documentación necesaria para comprender, instalar, usar y colaborar en el desarrollo de este proyecto.
-https://media-mia3-3.cdn.whatsapp.net/v/t61.24694-24/433255515_1003913094613477_4507387775409194624_n.jpg?ccb=11-4&oh=01_Q5Aa1QFSWQ-qHIpa5neHZcH2XJ9tNO01CeeTrlllsiE3IGQ_sg&oe=681F73AD&_nc_sid=5e03e0&_nc_cat=100
+
 ---
 
 # 👥 **Presentación del Equipo**
@@ -23,12 +23,12 @@ Nuestro equipo está conformado por estudiantes y desarrolladores apasionados po
       <td>Encargado de la coordinación general del equipo y el desarrollo backend del sistema.</td>
     </tr>
     <tr>
-      <td><img src="https://i.ibb.co/BK350b7/Whats-App-Image-2025-04-09-at-2-47-11-PM.jpg" width="100"/></td>
+      <td><img src="https://github.com/user-attachments/assets/824c40cb-9a0b-4356-88de-0250e09ca0b7" width="100"/></td>
       <td><strong>Juan Paez</strong><br/>Diseño UX y Frontend</td>
       <td>Responsable del diseño visual del sistema y de asegurar una experiencia de usuario fluida.</td>
     </tr>
     <tr>
-      <td><img src="https://i.ibb.co/q3P79WB/Whats-App-Image-2025-04-09-at-2-52-07-PM.jpg" width="100"/></td>
+      <td><img src="https://github.com/user-attachments/assets/7f33d453-8b66-44c5-83b6-9ae5b471b0f1" width="100"/></td>
       <td><strong>Miguel Rico</strong><br/>IA y Backend</td>
       <td>Desarrollador de los algoritmos de inteligencia artificial y lógica del servidor.</td>
     </tr>
@@ -46,10 +46,20 @@ Nuestro equipo está conformado por estudiantes y desarrolladores apasionados po
 ### 🧱 Diagrama de Clases
 
 El siguiente diagrama muestra las clases principales del sistema y sus relaciones:
-![Diagrama de clases](![WhatsApp Image 2025-04-30 at 12 08 09 PM](https://github.com/user-attachments/assets/eb212b69-762f-482f-9496-b0ea1e42c018)
-)
+
+![Diagrama de clases](https://github.com/user-attachments/assets/033e4f25-2d25-4531-ad66-eb26b5f963f8)
 
 ---
+
+### 🧭 Diagrama de Casos de Uso
+
+Este diagrama representa las distintas interacciones posibles entre los tipos de usuario y el sistema:
+
+![Casos de uso](https://github.com/user-attachments/assets/7ee40cbd-0726-4eda-98d2-676ac081c963)
+
+---
+
+
 
 ## 📽 Presentación del Proyecto
 
@@ -63,7 +73,7 @@ El siguiente diagrama muestra las clases principales del sistema y sus relacione
 A continuación, algunos mockups que ilustran la experiencia visual del usuario:
 
 - 🖼️ **Pantalla de inicio:**  
-  ![Pantalla de inicio](../assets/mockup_inicio.png)
+  ![Pantalla de inicio](https://github.com/user-attachments/assets/abbfdf72-e67d-4f5e-8875-c564e923951d)
 
 - 🖼️ **Vista de eventos en swipe:**  
   ![Swipe](../assets/mockup_swipe.png)
