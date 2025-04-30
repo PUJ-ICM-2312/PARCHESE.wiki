@@ -72,13 +72,6 @@ Este diagrama representa las distintas interacciones posibles entre los tipos de
 
 A continuación, algunos mockups que ilustran la experiencia visual del usuario:
 
-- 🖼️ **Pantalla de inicio:**  
-  ![Pantalla de inicio](https://github.com/user-attachments/assets/abbfdf72-e67d-4f5e-8875-c564e923951d)
-
-- 🖼️ **Vista de eventos en swipe:**  
-  ![Swipe](../assets/mockup_swipe.png)
-
-- 🖼️ **Vista de detalles del evento:**  
-  ![Detalles](../assets/mockup_detalles.png)
+[Ver Mockups del proyecto (Figma)](https://www.figma.com/design/cuBlWvCqTPw5e8PhXCOI7W/Untitled?fuid=1485807944569028263)
 
 ---
