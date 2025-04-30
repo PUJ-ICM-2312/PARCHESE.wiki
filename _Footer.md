@@ -62,9 +62,11 @@ Este diagrama representa las distintas interacciones posibles entre los tipos de
 
 
 ## 📽 Presentación del Proyecto
+[Presentación modelo negocio canvas sencillo y versátil azul y blanco.pdf](https://github.com/user-attachments/files/19982038/Presentacion.modelo.negocio.canvas.sencillo.y.versatil.azul.y.blanco.pdf)
 
-📎 [Ver presentación del proyecto (PDF)](https://drive.google.com/yourlinkaqui)  
+ 
 📺 [Video de presentación en YouTube](https://www.youtube.com/yourvideoid)
+
 
 ---
 
