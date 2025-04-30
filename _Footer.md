@@ -44,7 +44,6 @@ Nuestro equipo está conformado por estudiantes/desarrolladores apasionados por 
 
 Este diagrama representa las distintas interacciones posibles entre los tipos de usuario y el sistema:
 
-![WhatsApp Image 2025-04-30 at 11 54 59 AM](https://github.com/user-attachments/assets/11daa767-bea1-46cc-8438-91e2f5431093)
 
 
 ---
@@ -53,7 +52,8 @@ Este diagrama representa las distintas interacciones posibles entre los tipos de
 
 El siguiente diagrama muestra las clases principales del sistema y sus relaciones:
 
-![Diagrama de clases](../assets/WhatsApp%20Image%202025-04-30%20at%2011.54.59%20AM.jpeg)
+![Diagrama de clases](![WhatsApp Image 2025-04-30 at 12 08 09 PM](https://github.com/user-attachments/assets/eb212b69-762f-482f-9496-b0ea1e42c018)
+)
 
 ---
 
