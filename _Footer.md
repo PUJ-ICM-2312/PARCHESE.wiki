@@ -33,7 +33,7 @@ Nuestro equipo está conformado por estudiantes y desarrolladores apasionados po
       <td>Desarrollador de los algoritmos de inteligencia artificial y lógica del servidor.</td>
     </tr>
     <tr>
-      <td><img src="https://via.placeholder.com/100" width="100"/></td>
+      <td><img src="https://github.com/user-attachments/assets/c1def14d-fda1-4d9a-8b86-3cad5c6c8894" width="100"/></td>
       <td><strong>Nicolás Pérez</strong><br/>IA y Backend</td>
       <td>Apoya en el desarrollo de modelos de clasificación inteligente y pruebas del sistema.</td>
     </tr>
