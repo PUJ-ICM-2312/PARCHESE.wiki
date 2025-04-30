@@ -55,3 +55,25 @@ El siguiente diagrama muestra las clases principales del sistema y sus relacione
 ![Diagrama de clases](../assets/WhatsApp%20Image%202025-04-30%20at%2011.54.59%20AM.jpeg)
 
 ---
+
+## 📽 Presentación del Proyecto
+
+📎 [Ver presentación del proyecto (PDF)](https://drive.google.com/yourlinkaqui)  
+📺 [Video de presentación en YouTube](https://www.youtube.com/yourvideoid)
+
+---
+
+## 🎨 Mockups de la Aplicación
+
+A continuación, algunos mockups que ilustran la experiencia visual del usuario:
+
+- 🖼️ **Pantalla de inicio:**  
+  ![Pantalla de inicio](../assets/mockup_inicio.png)
+
+- 🖼️ **Vista de eventos en swipe:**  
+  ![Swipe](../assets/mockup_swipe.png)
+
+- 🖼️ **Vista de detalles del evento:**  
+  ![Detalles](../assets/mockup_detalles.png)
+
+---
