@@ -44,7 +44,8 @@ Nuestro equipo está conformado por estudiantes/desarrolladores apasionados por 
 
 Este diagrama representa las distintas interacciones posibles entre los tipos de usuario y el sistema:
 
-![Casos de uso](https://files.fm/u/c5cb2qcajx)
+![WhatsApp Image 2025-04-30 at 11 54 59 AM](https://github.com/user-attachments/assets/11daa767-bea1-46cc-8438-91e2f5431093)
+
 
 ---
 
