@@ -42,8 +42,9 @@ Nuestro equipo está conformado por estudiantes y desarrolladores apasionados po
 
 
 ---
+# 📊 **Diagramas del Proyecto**
 
-### 🧱 Diagrama de Clases
+## 🧱 Diagrama de Clases
 
 El siguiente diagrama muestra las clases principales del sistema y sus relaciones:
 
@@ -51,7 +52,7 @@ El siguiente diagrama muestra las clases principales del sistema y sus relacione
 
 ---
 
-### 🧭 Diagrama de Casos de Uso
+## 🧭 Diagrama de Casos de Uso
 
 Este diagrama representa las distintas interacciones posibles entre los tipos de usuario y el sistema:
 
@@ -61,16 +62,16 @@ Este diagrama representa las distintas interacciones posibles entre los tipos de
 
 
 
-## 📽 Presentación del Proyecto
+# 📽 Presentación del Proyecto
 
-📎[Primera Presentación](https://github.com/user-attachments/files/19982038/Presentacion.modelo.negocio.canvas.sencillo.y.versatil.azul.y.blanco.pdf)
+##📎[Primera Presentación](https://github.com/user-attachments/files/19982038/Presentacion.modelo.negocio.canvas.sencillo.y.versatil.azul.y.blanco.pdf)
 
-📎[ParcheseV2.pdf](https://github.com/user-attachments/files/19982062/ParcheseV2.pdf)
+##📎[ParcheseV2.pdf](https://github.com/user-attachments/files/19982062/ParcheseV2.pdf)
 
 
 ---
 
-## 🎨 Mockups de la Aplicación
+# 🎨 Mockups de la Aplicación
 
 A continuación, algunos mockups que ilustran la experiencia visual del usuario:
 
