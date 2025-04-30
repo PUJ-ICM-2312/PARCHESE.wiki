@@ -72,6 +72,6 @@ Este diagrama representa las distintas interacciones posibles entre los tipos de
 
 A continuación, algunos mockups que ilustran la experiencia visual del usuario:
 
-[Ver Mockups del proyecto (Figma)](https://www.figma.com/design/cuBlWvCqTPw5e8PhXCOI7W/Untitled?fuid=1485807944569028263)
+[Ver Mockups del proyecto (Figma)](https://www.figma.com/design/cuBlWvCqTPw5e8PhXCOI7W/Untitled?node-id=0-1&t=YQtV92FFDQoDf552-1)
 
 ---
