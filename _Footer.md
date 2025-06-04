@@ -68,6 +68,11 @@ Este diagrama representa las distintas interacciones posibles entre los tipos de
 
 📎[ParcheseV2.pdf](https://github.com/user-attachments/files/19982062/ParcheseV2.pdf)
 
+📎[Pitch Final.pdf](https://github.com/user-attachments/files/20598408/Pitch.Final.pdf)
+
+
+
+
 
 ---
 
